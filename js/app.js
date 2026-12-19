@@ -65,12 +65,10 @@ function updateRole(roleName) {
 
     // Show only permitted modules
     navLinks.forEach(link => {
-
         const moduleName = link.dataset.module;
-
-        link.hidden = !role.modules.includes(moduleName);
-
-    });
+        const hasAccess = role.modules.includes(moduleName);
+        link.style.display = hasAccess ? "flex" : "none";
+    }); 
 
     // Update role information
     roleDescription.textContent = role.description;
