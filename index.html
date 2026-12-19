@@ -1,20 +1,178 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>StudioOS — Workspace</title>
+
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
 </head>
+
 <body>
 
-    <div style="padding: 40px;">
-        <h1>StudioOS</h1>
-        <p>Your unified studio workspace.</p>
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="app-sidebar">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">S</span>
+                <span>StudioOS</span>
+            </a>
+
+            <div class="workspace-switcher">
+                <div class="workspace-avatar">W</div>
+                <div class="workspace-info">
+                    <strong>Wyrd Studio</strong>
+                    <span>Workspace</span>
+                </div>
+                <span class="switcher-arrow">⌄</span>
+            </div>
+
+            <div class="sidebar-group">
+                <p class="sidebar-label">WORKSPACE</p>
+
+                <nav class="app-nav" id="app-nav">
+
+                    <a href="#home" class="nav-link active"
+                        data-module="home">
+                        <span class="nav-icon">⌂</span>
+                        <span>Home</span>
+                    </a>
+
+                    <a href="#projects" class="nav-link"
+                        data-module="projects">
+                        <span class="nav-icon">▦</span>
+                        <span>Projects</span>
+                    </a>
+
+                    <a href="#clients" class="nav-link"
+                        data-module="clients">
+                        <span class="nav-icon">♧</span>
+                        <span>Clients</span>
+                    </a>
+
+                    <a href="#finance" class="nav-link"
+                        data-module="finance">
+                        <span class="nav-icon">₹</span>
+                        <span>Finance</span>
+                    </a>
+
+                    <a href="#hiring" class="nav-link"
+                        data-module="hiring">
+                        <span class="nav-icon">♙</span>
+                        <span>Hiring</span>
+                    </a>
+
+                    <a href="#sales" class="nav-link"
+                        data-module="sales">
+                        <span class="nav-icon">↗</span>
+                        <span>Sales</span>
+                    </a>
+
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="role-box">
+                    <label for="role-selector">VIEW AS</label>
+
+                    <select id="role-selector" class="input">
+                        <option value="admin">Admin</option>
+                        <option value="editor">Editor</option>
+                        <option value="finance">Finance member</option>
+                    </select>
+
+                    <p class="role-description" id="role-description">
+                        Access to all workspace modules.
+                    </p>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">AM</div>
+
+                    <div class="user-info">
+                        <strong>Alex Morgan</strong>
+                        <span id="user-role">Administrator</span>
+                    </div>
+
+                    <span class="profile-menu">···</span>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main workspace -->
+        <main class="app-main">
+
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span>/</span>
+                    <strong id="page-breadcrumb">Home</strong>
+                </div>
+
+                <div class="topbar-actions">
+                    <span class="today-label">Friday, December 18</span>
+
+                    <button class="icon-button" aria-label="Notifications">
+                        ♧
+                    </button>
+                </div>
+
+            </header>
+
+
+            <section class="workspace-content">
+
+                <div class="welcome-header">
+                    <div>
+                        <p class="eyebrow">YOUR WORKSPACE</p>
+                        <h1 id="page-title">Good morning, Alex.</h1>
+                        <p id="page-description">
+                            Here's what's happening across your studio today.
+                        </p>
+                    </div>
+
+                    <span class="date-badge">December 18, 2026</span>
+                </div>
+
+
+                <div class="module-placeholder" id="module-content">
+
+                    <div class="placeholder-icon">⌂</div>
+
+                    <h2>Welcome to StudioOS</h2>
+
+                    <p>
+                        Your projects, clients, finance, hiring and sales
+                        come together in one workspace.
+                    </p>
+
+                    <span class="status status-info">
+                        Application shell ready
+                    </span>
+
+                </div>
+
+            </section>
+
+        </main>
+
     </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
 
 </body>
 </html>
