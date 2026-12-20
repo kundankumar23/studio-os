@@ -221,6 +221,8 @@ function renderModule(moduleName) {
 // Role-based navigation
 function updateRole(roleName) {
 
+    document.body.classList.toggle("admin-role", roleName === "admin");
+
     const role = roleAccess[roleName];
 
     if (!role) return;
