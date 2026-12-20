@@ -292,3 +292,23 @@ document.querySelector(".date-badge").textContent =
 
 updateRole("admin");
 renderModule("home");
+
+
+// MOBILE SIDEBAR CONTROLS
+
+const mobileMenuButton = document.getElementById("mobile-menu-btn");
+const sidebarOverlay = document.getElementById("sidebar-overlay");
+
+function closeMobileSidebar() {
+    document.body.classList.remove("sidebar-open");
+}
+
+mobileMenuButton.addEventListener("click", () => {
+    document.body.classList.toggle("sidebar-open");
+});
+
+sidebarOverlay.addEventListener("click", closeMobileSidebar);
+
+navLinks.forEach(link => {
+    link.addEventListener("click", closeMobileSidebar);
+});
