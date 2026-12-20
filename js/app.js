@@ -314,3 +314,11 @@ sidebarOverlay.addEventListener("click", closeMobileSidebar);
 navLinks.forEach(link => {
     link.addEventListener("click", closeMobileSidebar);
 });
+
+// DESIGN SYSTEM MOBILE NAVIGATION
+
+const designSystemLink = document.querySelector(".design-system-link");
+
+if (designSystemLink) {
+    designSystemLink.addEventListener("click", closeMobileSidebar);
+}
