@@ -120,7 +120,7 @@ AI assistance was used to improve the development process. The project structure
 ## Project Links
 
 - **GitHub Repository:** https://github.com/kundankumar23/studio-os.git
-- **Live Application:** 
+- **Live Application:** https://kundankumar23.github.io/studio-os/#home
 
 ---
 
